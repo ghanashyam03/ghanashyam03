@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ghanashyam03/ghanashyam03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>Hi, I'm Ghanashyam V Narayan 👋</h1>
 
-Here are some ideas to get you started:
+  <p><strong>B.Tech IT Student</strong> building intelligent systems at the intersection of <strong>AI</strong>, <strong>Physics</strong>, and <strong>Software</strong>.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <a href="https://www.linkedin.com/in/ghanashyamvn/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+</div>
+
+---
+
+### Featured Projects
+
+- **[ASTRA](https://github.com/ghanashyam03/ASTRA)** — Physics-constrained space trajectory optimization
+- **[NexRoute](https://github.com/ghanashyam03/NexRoute)** — Advanced routing & navigation systems
+- **[ForWhile](https://github.com/ghanashyam03/ForWhile)** — Narrative programming language for kids
+- **[coderr.ai](https://github.com/ghanashyam03/coderr.ai)** — Local-first AI codebase intelligence
+- **[ElectroPINN](https://github.com/ghanashyam03/ElectroPINN)** — Physics-guided temporal models for battery state estimation
+
+---
+
+<div align="center">
+  <strong>Turning curiosity into code.</strong>
+</div>
