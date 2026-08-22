@@ -2,7 +2,7 @@
 
   <h1>Hi, I'm Ghanashyam V Narayan 👋</h1>
 
-  <p><strong>B.Tech IT Student</strong> building intelligent systems at the intersection of <strong>AI</strong>, <strong>Physics</strong>, and <strong>Software</strong>.</p>
+  <p><strong>IT Engineer</strong> building intelligent systems at the intersection of <strong>AI</strong>, <strong>Physics</strong>, and <strong>Software</strong>.</p>
 
   <a href="https://www.linkedin.com/in/ghanashyamvn/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
