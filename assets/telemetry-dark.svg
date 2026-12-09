@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" role="img" aria-label="GitHub Telemetry Snapshot for ghanashyam03">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .eyebrow { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #22D3EE; letter-spacing: 1.5px; }
+      .stamp { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #6e7681; }
+      .label { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b949e; letter-spacing: 0.9px; }
+      .value { font: 700 21px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #f0f6fc; }
+      .legend { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="195" rx="10" class="bg" />
+  <text x="34" y="32" class="eyebrow">TELEMETRY // LIVE GITHUB METRICS</text>
+  <text x="806" y="32" text-anchor="end" class="stamp">UPDATED 2026-12-09</text>
+
+  <rect x="34" y="52" width="181" height="62" rx="6" fill="#161b22" stroke="#30363d" stroke-width="0.8" /><text x="48" y="73" class="label">CONTRIBUTIONS (1Y)</text><text x="48" y="100" class="value">784</text><rect x="231" y="52" width="181" height="62" rx="6" fill="#161b22" stroke="#30363d" stroke-width="0.8" /><text x="245" y="73" class="label">ORIGINAL REPOS</text><text x="245" y="100" class="value">21</text><rect x="428" y="52" width="181" height="62" rx="6" fill="#161b22" stroke="#30363d" stroke-width="0.8" /><text x="442" y="73" class="label">STARS EARNED</text><text x="442" y="100" class="value">11</text><rect x="625" y="52" width="181" height="62" rx="6" fill="#161b22" stroke="#30363d" stroke-width="0.8" /><text x="639" y="73" class="label">EXTERNAL PRs MERGED</text><text x="639" y="100" class="value">11</text>
+
+  <rect x="34" y="140" width="772" height="8" rx="3" fill="#21262d" />
+  <rect x="34.00" y="140" width="500.30" height="8" rx="3" fill="#3572A5" /><rect x="535.80" y="140" width="152.90" height="8" fill="#3178c6" /><rect x="690.20" y="140" width="37.10" height="8" fill="#A97BFF" /><rect x="728.80" y="140" width="37.10" height="8" fill="#e34c26" /><rect x="767.40" y="140" width="37.10" height="8" rx="3" fill="#f1e05a" />
+  <circle cx="38.0" cy="168" r="4" fill="#3572A5" /><text x="47.0" y="172" class="legend">Python · 13 (65%)</text><circle cx="179.6" cy="168" r="4" fill="#3178c6" /><text x="188.6" y="172" class="legend">TypeScript · 4 (20%)</text><circle cx="341.6" cy="168" r="4" fill="#A97BFF" /><text x="350.6" y="172" class="legend">Kotlin · 1 (5%)</text><circle cx="469.6" cy="168" r="4" fill="#e34c26" /><text x="478.6" y="172" class="legend">HTML · 1 (5%)</text><circle cx="584.0" cy="168" r="4" fill="#f1e05a" /><text x="593.0" y="172" class="legend">JavaScript · 1 (5%)</text>
+</svg>
